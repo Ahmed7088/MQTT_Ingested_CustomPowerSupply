@@ -1,0 +1,16 @@
+{
+  "SERIAL_PORT": "COM1",
+  "BAUD_RATE": "19200",
+  "MQTT_BROKER": "localhost",
+  "MQTT_PORT": "1883",
+  "PREFIX": "helix",
+  "RACK_CODE": "rack-01",
+  "RACK_ID": "1",
+  "CSV_FILE": "backup_data.csv",
+  "BUFFER_SIZE": 1000,
+  "RETRY_INTERVAL": 5,
+  "TEST_USERNAME": "",
+  "TEST_PASSWORD": "",
+  "DEBUG_RAW_SERIAL_LOG": false,
+  "CHART_REFRESH_MS": 500
+}

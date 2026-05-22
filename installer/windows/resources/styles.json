@@ -1,0 +1,12 @@
+{
+    "colors": {
+        "primary": "#007ACC",
+        "secondary": "#0056b3",
+        "background": "#FFFFFF",
+        "text": "#000000"
+    },
+    "fonts": {
+        "title": "Segoe UI",
+        "body": "Segoe UI"
+    }
+}

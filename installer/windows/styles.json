@@ -1,0 +1,21 @@
+{
+    "colors": {
+        "primary": "#2B5797",
+        "secondary": "#1E3D6B",
+        "accent": "#00A4EF",
+        "background": "#FFFFFF",
+        "text": "#333333",
+        "success": "#107C10",
+        "warning": "#FDB813",
+        "error": "#E81123"
+    },
+    "fonts": {
+        "title": "Segoe UI",
+        "body": "Segoe UI",
+        "size": {
+            "title": "24",
+            "subtitle": "18",
+            "body": "12"
+        }
+    }
+}

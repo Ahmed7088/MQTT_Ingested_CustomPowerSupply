@@ -1,0 +1,79 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local development
+.env
+.env.local
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Allow build_windows.spec for PyInstaller build
+!build_windows.spec
+
+# Allow pyinstaller_build.log for troubleshooting
+!pyinstaller_build.log
+
+# Logs
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Application specific build directories
+installer/windows/Output/
+installer/windows/dist/
+installer/windows/bundle/
+
+# Local/runtime configuration
+local_admin_config.json
+db_config.json
+gc_run_tracker.json
+token.enc
+*.enc
+backup_data.csv
+
+# Installer/runtime binaries
+*.exe
+*.dll
+*.7z
+installer/windows/dependencies/
+installer/windows/dist/
+installer/windows/Output/
+installer/windows/bundle/
+output/
+*.csv
+sent_files.json
+local_admin_config.json
